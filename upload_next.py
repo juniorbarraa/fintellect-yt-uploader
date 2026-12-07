@@ -156,11 +156,17 @@ def process_item(youtube, creds, item, defaults, folder_id, workdir):
         now = datetime.now(timezone.utc)
         if dt <= now:
             print(f"publishAt {publish_at} já passou — o YouTube publica na hora.")
+    # REGRA PERMANENTE (Junior, 2026-12-07): todo vídeo/Short do Fintellect Lab
+    # divulga o blog na descrição — sempre, sem exceção.
+    description = item.get("description", defaults.get("description", ""))
+    blog_line = "📝 Read more on the blog: https://fintellectlab.blogspot.com"
+    if "fintellectlab.blogspot.com" not in description:
+        description = (description + "\n\n" + blog_line) if description else blog_line
     resp = upload_video(
         youtube,
         local_path,
         title=item["title"],
-        description=item.get("description", defaults.get("description", "")),
+        description=description,
         tags=item.get("tags", defaults.get("tags", [])),
         category_id=item.get("categoryId", defaults.get("categoryId", "27")),
         privacy_status="private",

@@ -6,6 +6,7 @@
   },
   "defaults": {
     "categoryId": "27",
+    "description": "📝 Read more on the blog: https://fintellectlab.blogspot.com",
     "language": "en",
     "privacyStatus": "private",
     "tags": [
