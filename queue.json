@@ -1,1 +1,102 @@
-{"channel":{"handle":"@fintellectlab","id":"UC_0lnE-DuCjaVFMF7DVhddQ","name":"Fintellect Lab"},"defaults":{"categoryId":"27","language":"en","privacyStatus":"private","tags":["personal finance","personal finance for beginners","personal finance basics","personal finance tips","ai stocks crash","stock market crash 2026","smart money","dividend stocks","investing for beginners","how to invest","stock market news","passive income","financial education","S&P 500","nasdaq crash","bitcoin crash","investing basics","portfolio","warren buffett","fintellect lab"]},"drive_folder_id":"1Qj1ELBQWkTEhCCwNi4LYmhrjEfnAF3cJ","items":[{"description":"Full video: https://youtu.be/Y16bxiH6ZtU #Shorts","drive_file_id":"1B0nulEXXjZDiIMBdD1xwNJ9Vn-ldg23j","file_name":"short-01-cold-open.mp4","id":"short-01","note":"Slot 14:00 Fortaleza já passou — publishAt no passado faz o YouTube publicar na hora.","publish_at":"2026-12-07T17:00:00Z","size_bytes":11260025,"status":"pending","title":"In One Week, Alex Lost More Than He Saved in 6 Months","uploaded_at":null,"video_id":null},{"description":"Full video: https://youtu.be/Y16bxiH6ZtU #Shorts","drive_file_id":"1dOYF0e2ArKbQwmQI_052UIElHSRQydz2","file_name":"short-02-money-moves.mp4","id":"short-02","note":"16:00 Fortaleza.","publish_at":"2026-12-07T19:00:00Z","size_bytes":7616829,"status":"pending","title":"Money Doesn't Disappear. It Moves.","uploaded_at":null,"video_id":null},{"description":"Full video: https://youtu.be/Y16bxiH6ZtU #Shorts","drive_file_id":"1s8lrFeatLI-2M-uXPItogpQiUIlGtu6O","file_name":"short-03-three-moves.mp4","id":"short-03","note":"19:00 Fortaleza.","publish_at":"2026-12-07T22:00:00Z","size_bytes":10718810,"status":"pending","title":"3 Moves. One Night.","uploaded_at":null,"video_id":null},{"description":"Full video: https://youtu.be/Y16bxiH6ZtU #Shorts","drive_file_id":"1ir5Hgzfqdztw9FF3-NyIrI8DN2ID33RM","file_name":"short-04-smart-money.mp4","id":"short-04","note":"20:00 Fortaleza.","publish_at":"2026-12-07T23:00:00Z","size_bytes":4013538,"status":"pending","title":"Where the Smart Money Went","uploaded_at":null,"video_id":null},{"description":"Full video: https://youtu.be/Y16bxiH6ZtU #Shorts","drive_file_id":"1YEZuKZ-zLPuhEdVdgBjJUUjZPTZTk5sq","file_name":"short-05-different-alex.mp4","id":"short-05","note":"22:00 Fortaleza.","publish_at":"2026-12-08T01:00:00Z","size_bytes":5887970,"status":"pending","title":"Different Alex.","uploaded_at":null,"video_id":null}]}
+{
+  "channel": {
+    "handle": "@fintellectlab",
+    "id": "UC_0lnE-DuCjaVFMF7DVhddQ",
+    "name": "Fintellect Lab"
+  },
+  "defaults": {
+    "categoryId": "27",
+    "language": "en",
+    "privacyStatus": "private",
+    "tags": [
+      "personal finance",
+      "personal finance for beginners",
+      "personal finance basics",
+      "personal finance tips",
+      "ai stocks crash",
+      "stock market crash 2026",
+      "smart money",
+      "dividend stocks",
+      "investing for beginners",
+      "how to invest",
+      "stock market news",
+      "passive income",
+      "financial education",
+      "S&P 500",
+      "nasdaq crash",
+      "bitcoin crash",
+      "investing basics",
+      "portfolio",
+      "warren buffett",
+      "fintellect lab"
+    ]
+  },
+  "drive_folder_id": "1Qj1ELBQWkTEhCCwNi4LYmhrjEfnAF3cJ",
+  "items": [
+    {
+      "description": "Full video: https://youtu.be/Y16bxiH6ZtU #Shorts",
+      "drive_file_id": "1B0nulEXXjZDiIMBdD1xwNJ9Vn-ldg23j",
+      "file_name": "short-01-cold-open.mp4",
+      "id": "short-01",
+      "note": "Slot 14:00 Fortaleza já passou — publishAt no passado faz o YouTube publicar na hora.",
+      "publish_at": "2026-12-07T17:00:00Z",
+      "size_bytes": 11260025,
+      "status": "done",
+      "title": "In One Week, Alex Lost More Than He Saved in 6 Months",
+      "uploaded_at": "2026-12-07T18:58:33.911555Z",
+      "video_id": "VahJpVq-BPg"
+    },
+    {
+      "description": "Full video: https://youtu.be/Y16bxiH6ZtU #Shorts",
+      "drive_file_id": "1dOYF0e2ArKbQwmQI_052UIElHSRQydz2",
+      "file_name": "short-02-money-moves.mp4",
+      "id": "short-02",
+      "note": "16:00 Fortaleza.",
+      "publish_at": "2026-12-07T19:00:00Z",
+      "size_bytes": 7616829,
+      "status": "done",
+      "title": "Money Doesn't Disappear. It Moves.",
+      "uploaded_at": "2026-12-07T18:58:36.972015Z",
+      "video_id": "_Ott8awMX5w"
+    },
+    {
+      "description": "Full video: https://youtu.be/Y16bxiH6ZtU #Shorts",
+      "drive_file_id": "1s8lrFeatLI-2M-uXPItogpQiUIlGtu6O",
+      "file_name": "short-03-three-moves.mp4",
+      "id": "short-03",
+      "note": "19:00 Fortaleza.",
+      "publish_at": "2026-12-07T22:00:00Z",
+      "size_bytes": 10718810,
+      "status": "done",
+      "title": "3 Moves. One Night.",
+      "uploaded_at": "2026-12-07T18:58:40.484194Z",
+      "video_id": "JU6WBJu5c0c"
+    },
+    {
+      "description": "Full video: https://youtu.be/Y16bxiH6ZtU #Shorts",
+      "drive_file_id": "1ir5Hgzfqdztw9FF3-NyIrI8DN2ID33RM",
+      "file_name": "short-04-smart-money.mp4",
+      "id": "short-04",
+      "note": "20:00 Fortaleza.",
+      "publish_at": "2026-12-07T23:00:00Z",
+      "size_bytes": 4013538,
+      "status": "done",
+      "title": "Where the Smart Money Went",
+      "uploaded_at": "2026-12-07T18:58:44.060687Z",
+      "video_id": "TX9M3I9QTiU"
+    },
+    {
+      "description": "Full video: https://youtu.be/Y16bxiH6ZtU #Shorts",
+      "drive_file_id": "1YEZuKZ-zLPuhEdVdgBjJUUjZPTZTk5sq",
+      "file_name": "short-05-different-alex.mp4",
+      "id": "short-05",
+      "note": "22:00 Fortaleza.",
+      "publish_at": "2026-12-08T01:00:00Z",
+      "size_bytes": 5887970,
+      "status": "done",
+      "title": "Different Alex.",
+      "uploaded_at": "2026-12-07T18:58:47.238803Z",
+      "video_id": "TnDTfemw4As"
+    }
+  ]
+}
